@@ -1,0 +1,34 @@
+----------------------------------------
+Problematica
+El usuaio quiere saber si un cliente por su edad puede o no ingresar a una discoteca
+
+----------------------------------------
+
+----------------------------------------
+Algoritmo:
+#Paso1: Solicitar al cliente que informe su edad
+#Paso2: Verificar si la edad ingresada cumple con el requisito
+#Paso3: Informar al cliente si puede ingresar o no a la discoteca 
+----------------------------------------
+
+----------------------------------------
+Pseudocodigo:
+Inicio
+#Paso1: Solicitar al cliente que informe su edad
+Mensaje: "Por favor informar la edad del cliente"
+Asignar a la variable edad el dato ingresado
+
+#Paso2: Verificar si la edad ingresada cumple con el requisito
+Si edad>=18
+    Asignar a la variable permitido = verdadero
+Sino
+    Asignar a la variable permitido = falso
+Fin si
+#Paso3: Informar al cliente si puede ingresar o no a la discoteca 
+Si permitido = verdadero
+    Mensaje: "Puede ingresar"
+Sino
+    Mensaje: "No puede ingresar"
+Fin si
+Fin
+----------------------------------------
